@@ -3,13 +3,15 @@
 `POST /receipts`
 
 ### Request header
-`Authorization: [token]`
+- `Content-Type: application/json`
+- `Authorization: [token]`
 
-### Request parameters
-Data: receipt data in JSON format
+### Request body
+- Receipt data in JSON format
 
 ### Sample request
-`curl -X POST -H "Content-Type: application/json" -H "Authorization: <TOKEN>" -d <RECEIPT_DATA> https://some.domain/receipts`
+`curl -X POST -H "Content-Type: application/json" -H "Authorization: [token]" -d [receipt_data] https://some.domain/receipts`
 
-### Response
-Status code: `200`
+### Responses
+- Success
+  - Status code: `200`
