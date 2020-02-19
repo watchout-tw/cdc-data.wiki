@@ -1,6 +1,6 @@
 ## Create a new receipt
 
-`POST /api/receipts`
+`POST /receipts`
 
 ### Request header
 - `Content-Type: application/json`
@@ -10,7 +10,7 @@
 - Receipt data in JSON format
 
 ### Sample request
-`curl -X POST -H "Content-Type: application/json" -H "Authorization: [token]" -d [receipt_data] https://some.domain/api/receipts`
+`curl -X POST -H "Content-Type: application/json" -H "Authorization: [token]" -d [receipt_data] https://[base_url]/receipts`
 
 ### Responses
 - Success
